@@ -1,0 +1,22 @@
+[
+  {
+    "category_text": null,
+    "keyword": "诺基亚",
+    "expected": "诺基亚"
+  },
+  {
+    "category_text": null,
+    "keyword": "手机",
+    "expected": "手机"
+  },
+  {
+    "category_text": "手机类型",
+    "keyword": "诺基亚",
+    "expected": "诺基亚"
+  },
+  {
+    "category_text": null,
+    "keyword": "321312412",
+    "expected": null
+  }
+]

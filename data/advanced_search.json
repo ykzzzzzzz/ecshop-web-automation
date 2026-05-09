@@ -1,0 +1,42 @@
+[
+  {
+    "keyword": "手机",
+    "category_text": null,
+    "brand": null,
+    "goods_type": null,
+    "min_price": null,
+    "max_price": null,
+    "hide": null,
+    "expected": "手机"
+  },
+  {
+    "keyword": "诺基亚",
+    "category_text": "    GSM手机",
+    "brand": null,
+    "goods_type": null,
+    "min_price": null,
+    "max_price": null,
+    "hide": null,
+    "expected": "GSM手机 > "
+  },
+  {
+    "keyword": null,
+    "category_text": "手机配件",
+    "brand": null,
+    "goods_type": null,
+    "min_price": null,
+    "max_price": null,
+    "hide": null,
+    "expected": "手机配件"
+  },
+  {
+    "keyword": "3213124",
+    "category_text": null,
+    "brand": null,
+    "goods_type": null,
+    "min_price": null,
+    "max_price": null,
+    "hide": null,
+    "expected": null
+  }
+]

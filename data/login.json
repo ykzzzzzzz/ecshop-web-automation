@@ -1,0 +1,26 @@
+[
+  {
+    "username": "19056476276",
+    "password": "123456",
+    "result_type": "redirect",
+    "expected": "成功"
+  },
+  {
+    "username": "19056476276",
+    "password": "1234",
+    "result_type": "redirect",
+    "expected": "错误"
+  },
+  {
+    "username": "19056476276",
+    "password": "",
+    "result_type": "alert",
+    "expected": "不能为空"
+  },
+  {
+    "username": "",
+    "password": "1234",
+    "result_type": "alert",
+    "expected": "不能为空"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "password": "12345",
+    "confirm_password": "12345",
+    "mas": "我最好朋友的生日？",
+    "MSN": null,
+    "pass_answer": "2005.3.21",
+    "result_type": "alert",
+    "expected": "不能少于"
+  },
+  {
+    "password": "",
+    "confirm_password": "",
+    "mas": "我最好朋友的生日？",
+    "MSN": null,
+    "pass_answer": "2005.3.21",
+    "result_type": "alert",
+    "expected": "不能为空"
+  },
+  {
+    "password": "123456",
+    "confirm_password": "654321",
+    "mas": "我最好朋友的生日？",
+    "MSN": null,
+    "pass_answer": "2005.3.21",
+    "result_type": "alert",
+    "expected": "密码不一致"
+  },
+  {
+    "password": "654321",
+    "confirm_password": "654321",
+    "mas": null,
+    "MSN": null,
+    "pass_answer": "2005.3.21",
+    "result_type": "alert",
+    "expected": "没有完成密码提示"
+  },
+  {
+    "password": "654321",
+    "confirm_password": "654321",
+    "mas": "我最喜爱的歌曲？",
+    "MSN": null,
+    "pass_answer": "",
+    "result_type": "alert",
+    "expected": "没有完成密码提示"
+  },
+  {
+    "password": "654321",
+    "confirm_password": "654321",
+    "mas": "我最喜爱的歌曲？",
+    "MSN": "190564722278",
+    "pass_answer": "321",
+    "result_type": "alert",
+    "expected": "不是一个有效的邮件地址"
+  }
+]
