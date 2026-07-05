@@ -1,8 +1,7 @@
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
-from ecshop_project.config import CHROMEDRIVER_PATH
+from .config import CHROMEDRIVER_PATH, PATH
 import os
-from ecshop_project.config import  PATH
 from logging import handlers
 import json
 import logging
@@ -50,4 +49,6 @@ class GetLog:
             cls.__log.addHandler(tf)
         return cls.__log
 
-
+def yk_name():
+    name = "this is a test branch"
+    return name
