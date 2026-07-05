@@ -175,6 +175,8 @@ class BasePage:
         t = timeout or self.default_timeout
         WebDriverWait(self.driver, t).until(EC.presence_of_element_located(locator))
         self.click(locator)
+    def this_is_a_test_method(self):
+        print("This is a test method in BasePage.")
 
 
 
